@@ -7,7 +7,7 @@ manifest:
   projects:
     - name: zmk
       remote: northisup
-      revision: adv360-z4.1
+      revision: zmk-v0.3.0-210-g08a86e66-adv360.1
       import: app/west.yml
   self:
     path: config
